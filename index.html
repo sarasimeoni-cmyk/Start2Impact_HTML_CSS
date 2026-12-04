@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sara Simeoni | UX/UI Designer</title>
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  
+ <!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Il tuo CSS personalizzato -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-lavender sticky-top py-3">
+  <div class="container">
+   <a class="navbar-brand d-inline-flex align-items-center" href="index.html">
+  <img src="assets/img/logo-sara-simeoni.svg" alt="Sara Simeoni" class="navbar-logo-svg">
+</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+            data-bs-target="#menu" aria-controls="menu"
+            aria-expanded="false" aria-label="Apri il menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mx-auto gap-lg-4 my-2 my-lg-0">
+        <li class="nav-item"><a class="nav-link" href="progetti.html">Progetti</a></li>
+        <li class="nav-item"><a class="nav-link" href="cv.html">Cv</a></li>
+      </ul>
+      <div class="d-flex">
+        <a href="contatti.html" class="btn-purple-pill">Contattami</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+ <!-- HERO SECTION -->
+  <header class="section-cream py-5 py-lg-6">
+    <div class="container py-4">
+      <div class="row align-items-center justify-content-between g-5">
+        <!-- Colonna Testo -->
+        <div class="col-lg-6">
+          <h1 class="display-4 fw-medium mb-4 hero-title">
+            Ciao! Sono Sara,<br>
+            UX/UI Designer
+          </h1>
+          <p class="lead text-muted-custom mb-4">
+            Trasformo problemi complessi in esperienze digitali chiare, accessibili e piacevoli da usare. Parto sempre dalle persone: capisco cosa cercano, dove si bloccano e come rendere tutto più semplice.
+          </p>
+          <div class="d-flex flex-wrap align-items-center gap-4 pt-2">
+            <a href="contatti.html" class="btn btn-dark-pill">Contattami</a>
+            <a href="#progetti" class="link-arrow text-dark text-decoration-none fw-medium">
+              Guarda i progetti <i class="bi bi-arrow-down ms-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Colonna Immagine -->
+        <div class="col-lg-6 text-center">
+          <div class="hero-illustration-wrapper mx-auto">
+            <img 
+              src="assets/img/hero-home.png" 
+              alt="Ritratto di Sara Simeoni con cornice lavanda e adesivi illustrati delle sue passioni" 
+              class="img-fluid hero-portrait-composition"
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- COMPETENZE / SKILLS -->
+  <section class="section-peach py-5 py-lg-6">
+    <div class="container py-3">
+      <span class="eyebrow-label">COMPETENZE / SKILLS</span>
+      <h2 class="section-title mb-5">Dalle domande alle interfacce</h2>
+
+      <div class="row g-4 g-lg-5 pt-2">
+        <!-- Step 01 -->
+        <div class="col-md-4">
+          <span class="step-number">01</span>
+          <h3 class="h5 fw-semibold mt-2 mb-3">Capire le persone</h3>
+          <p class="text-muted-custom small mb-4">
+            Ascolto bisogni, contesti e difficoltà. Metto a fuoco il problema prima di cercare una soluzione.
+          </p>
+          <div class="d-flex flex-wrap gap-3 skill-tags">
+            <span>User research</span>
+            <span>Usabilità</span>
+          </div>
+        </div>
+
+        <!-- Step 02 -->
+        <div class="col-md-4">
+          <span class="step-number">02</span>
+          <h3 class="h5 fw-semibold mt-2 mb-3">Dare forma alle idee</h3>
+          <p class="text-muted-custom small mb-4">
+            Trasformo intuizioni e ricerca in percorsi chiari, wireframe e interfacce curate.
+          </p>
+          <div class="d-flex flex-wrap gap-3 skill-tags">
+            <span>Wireframing</span>
+            <span>UI design</span>
+          </div>
+        </div>
+
+        <!-- Step 03 -->
+        <div class="col-md-4">
+          <span class="step-number">03</span>
+          <h3 class="h5 fw-semibold mt-2 mb-3">Provare e migliorare</h3>
+          <p class="text-muted-custom small mb-4">
+            Prototipo e metto alla prova le idee. Lavoro sulla coerenza e sui dettagli, un'iterazione alla volta.
+          </p>
+          <div class="d-flex flex-wrap gap-3 skill-tags">
+            <span>Prototipazione</span>
+            <span>Design system</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGETTI IN EVIDENZA -->
+  <section id="progetti" class="section-cream py-5 py-lg-6">
+    <div class="container py-3">
+      <span class="eyebrow-label">PROGETTI IN EVIDENZA</span>
+      <h2 class="section-title mb-5">Il design, messo in pratica</h2>
+
+      <div class="row g-4 g-lg-5">
+        <!-- Progetto 1 -->
+        <div class="col-md-6">
+          <a href="progetto-isola-bio.html" class="project-card text-decoration-none text-dark d-block">
+            <div class="project-thumb bg-lavender rounded-4 p-4 p-lg-5 mb-3 d-flex align-items-center justify-content-center">
+              <img src="assets/img/progetto-1.png" alt="Isola Bio Mockup" class="img-fluid">
+            </div>
+            <h3 class="h5 fw-semibold mb-1">Isola Bio</h3>
+            <p class="text-muted-custom small mb-3">
+              Ho ridisegnato il sito di Isola Bio partendo da chi lo usa davvero: audit di accessibilità, personas e user journey, fino a wireframe e interfaccia desktop e mobile.
+            </p>
+            <div class="project-tags">
+              <span>UX RESEARCH</span>
+              <span class="mx-2 text-muted">|</span>
+              <span>UI DESIGN</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Progetto 2 -->
+        <div class="col-md-6">
+          <a href="progetto-2.html" class="project-card text-decoration-none text-dark d-block">
+            <div class="project-thumb bg-peach rounded-4 p-4 p-lg-5 mb-3 d-flex align-items-center justify-content-center">
+              <!-- Inserisci qui lo screenshot mockup -->
+              <img src="assets/img/progetto-2.png" alt="Progetto 2 Mockup" class="img-fluid">
+            </div>
+            <h3 class="h5 fw-semibold mb-1">OraperOra</h3>
+            <p class="text-muted-custom small mb-3">
+              Progetto di gruppo per una banca del tempo: dall'analisi di servizi simili al naming e all'identità visiva, fino ai wireframe della landing page.
+            </p>
+            <div class="project-tags">
+              <span>BRANDING</span>
+              <span class="mx-2 text-muted">|</span>
+              <span>WIREFRAMING</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / RESTIAMO IN CONTATTO -->
+  <section class="bg-lavender py-5">
+    <div class="container py-3">
+      <div class="row align-items-center justify-content-between g-4">
+        <div class="col-md-7">
+          <h2 class="section-title mb-3">Entriamo in contatto</h2>
+          <div class="d-flex flex-wrap gap-4">
+            <a href="https://www.linkedin.com/in/sara-simeoni-017467245" target="_blank" rel="noopener noreferrer" class="social-link">
+              Linkedin <i class="bi bi-box-arrow-up-right ms-1"></i>
+            </a>
+            <a href="https://github.com/sarasimeoni-cmyk" target="_blank" rel="noopener noreferrer" class="social-link">
+              GitHub <i class="bi bi-box-arrow-up-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+        <div class="col-md-5 text-md-end">
+          <a href="contatti.html" class="btn btn-purple-pill">Contattami</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="section-cream py-4 border-top">
+    <div class="container">
+      <p class="small text-muted-custom mb-0">© Sara Simeoni · UX/UI Designer</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

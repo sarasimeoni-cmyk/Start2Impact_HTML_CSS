@@ -1,0 +1,455 @@
+// =========================================
+// 1. VARIABILI
+// =========================================
+$bg-cream: #F6F5F0;
+$bg-lavender: #E1DCF7;
+$bg-peach: #F6D8C6;
+$accent-purple: #6B3CE9;
+$accent-purple-hover: #572cc9;
+$text-dark: #1E1E1E;
+$text-muted: #5A5A5A;
+
+$font-heading: 'Fraunces', Georgia, serif;
+$font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+// =========================================
+// 2. MIXIN (Regole riutilizzabili)
+// =========================================
+@mixin pill-button($bg, $hover-bg, $padding: 0.65rem 1.75rem, $size: 0.9rem) {
+  background-color: $bg;
+  color: #ffffff;
+  border-radius: 50px;
+  padding: $padding;
+  font-size: $size;
+  font-weight: 500;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+
+  &:hover {
+    background-color: $hover-bg;
+    color: #ffffff;
+    transform: translateY(-2px);
+  }
+}
+
+// =========================================
+// 3. STILI BASE E TIPOGRAFIA
+// =========================================
+body {
+  font-family: $font-body;
+  color: $text-dark;
+  background-color: $bg-cream;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .navbar-brand, .section-title {
+  font-family: $font-heading;
+  letter-spacing: -0.02em;
+}
+
+// Titoli editoriali in Fraunces
+.hero-title,
+.cv-title,
+.contact-title,
+.projects-title,
+.project-detail-title {
+  font-family: $font-heading;
+  font-variation-settings: "SOFT" 50, "WONK" 0;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.eyebrow-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $text-muted;
+  margin-bottom: 0.5rem;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+// =========================================
+// 4. SFONDI E COLORI UTILITY
+// =========================================
+.section-cream { background-color: $bg-cream; }
+.bg-lavender   { background-color: $bg-lavender; }
+.bg-peach      { background-color: $bg-peach; }
+.section-peach { background-color: $bg-peach; }
+.text-muted-custom { color: $text-muted; }
+.text-purple   { color: $accent-purple; }
+
+@media (min-width: 992px) {
+  .py-lg-6 {
+    padding-top: 5.5rem !important;
+    padding-bottom: 5.5rem !important;
+  }
+}
+
+// =========================================
+// 5. BOTTONI
+// =========================================
+.btn-dark-pill {
+  @include pill-button($text-dark, #333333);
+}
+
+.btn-purple-pill {
+  @include pill-button($accent-purple, $accent-purple-hover, 0.75rem 2.2rem, 0.95rem);
+}
+
+// =========================================
+// 6. NAVBAR (Con nesting Sass)
+// =========================================
+.navbar {
+  .navbar-logo-svg {
+    height: 60px;
+    width: auto;
+    display: block;
+  }
+
+  .nav-link.active {
+    text-decoration-thickness: 1.5px;
+    font-weight: 500;
+  }
+
+  .btn-purple-pill {
+    padding: 0.55rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+// =========================================
+// 7. HERO & FOTO PROFILO
+// =========================================
+.hero-illustration-wrapper {
+  max-width: 440px;
+  width: 100%;
+}
+
+.hero-portrait-composition {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 991.98px) {
+  .hero-illustration-wrapper {
+    max-width: 340px;
+    margin-top: 1rem;
+  }
+}
+
+// =========================================
+// 8. SKILLS & PROGETTI (HOME)
+// =========================================
+.step-number {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: $accent-purple;
+}
+
+.skill-tags span {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: $accent-purple;
+}
+
+.project-thumb {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+
+  img {
+    transition: transform 0.35s ease;
+  }
+}
+
+.project-card:hover .project-thumb img {
+  transform: scale(1.03);
+}
+
+.project-tags {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: $text-muted;
+}
+
+.social-link {
+  color: $text-dark;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: $accent-purple;
+  }
+}
+
+// =========================================
+// 9. PAGINA CURRICULUM VITAE (cv.html)
+// =========================================
+img.profile-img {
+  width: 180px;
+  height: 270px;
+  border-radius: 27px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.cv-sidebar-peach {
+  background-color: $bg-peach;
+}
+
+.cv-step-label,
+.cv-period {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $accent-purple;
+}
+
+.cv-card {
+  background-color: transparent;
+  border: 1px solid rgba(30, 30, 30, 0.14);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+
+  &:hover {
+    border-color: rgba($accent-purple, 0.4);
+    background-color: rgba(255, 255, 255, 0.45);
+  }
+}
+
+// =========================================
+// 10. PAGINA CONTATTI (contatti.html)
+// =========================================
+.contact-info-box {
+  background-color: $bg-peach;
+  width: 100%;
+}
+
+.contact-form-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(30, 30, 30, 0.1);
+  width: 100%;
+  flex: 1;
+}
+
+.custom-input {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: $bg-cream;
+  border: 1px solid rgba(30, 30, 30, 0.15);
+  border-radius: 12px;
+  padding: 0.7rem 1rem;
+  font-size: 0.92rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &:focus {
+    background-color: #ffffff;
+    border-color: $accent-purple;
+    box-shadow: 0 0 0 3px rgba($accent-purple, 0.15);
+  }
+}
+
+// =========================================
+// 11. PAGINA PROGETTI
+// =========================================
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem 2.5rem;
+
+  @media (max-width: 767.98px) {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+.project-showcase-box {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  .project-index {
+    position: absolute;
+    top: 1.25rem;
+    left: 1.5rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $accent-purple;
+  }
+
+  .project-img-wrapper img {
+    transition: transform 0.35s ease;
+  }
+}
+
+.project-card:hover .project-showcase-box .project-img-wrapper img {
+  transform: scale(1.03);
+}
+
+.project-meta {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $accent-purple;
+}
+
+// =========================================
+// 12. PAGINA SINGOLO PROGETTO
+// =========================================
+.back-link {
+  color: $text-dark;
+  transition: color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    color: $accent-purple;
+    transform: translateX(-3px);
+  }
+}
+
+.case-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $accent-purple;
+  background-color: rgba($accent-purple, 0.1);
+  padding: 0.4rem 0.85rem;
+  border-radius: 50px;
+}
+
+.role-pill {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: $text-dark;
+  background-color: rgba(255, 255, 255, 0.65);
+  padding: 0.35rem 0.8rem;
+  border-radius: 50px;
+}
+
+.stat-number {
+  font-family: $font-heading;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: $accent-purple;
+  line-height: 1.1;
+}
+
+.case-hero-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+
+  img {
+    max-height: 520px;
+    object-fit: contain;
+  }
+}
+
+.case-peach-box {
+  background-color: $bg-peach;
+}
+
+.case-list {
+  padding-left: 1.1rem;
+
+  li {
+    margin-bottom: 0.5rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.case-numbered-list {
+  padding-left: 1.1rem;
+}
+
+// Box immagini
+.case-image-slot,
+.case-image-slot-wide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+
+  a {
+    display: block;
+    width: 100%;
+    transition: transform 0.25s ease;
+
+    &:hover {
+      transform: scale(1.015);
+    }
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    display: block;
+  }
+}
+
+.case-image-slot {
+  min-height: 200px;
+}
+
+.case-image-slot-wide {
+  min-height: 260px;
+}
+
+.case-next-bar {
+  background-color: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(30, 30, 30, 0.12);
+}
+
+.touchpoint-img-box,
+.touchpoint-text-box {
+  height: 400px;
+}
+
+.touchpoint-img-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &.is-brand img {
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .touchpoint-img-box,
+  .touchpoint-text-box {
+    height: auto;
+  }
+}
