@@ -415,4 +415,9 @@ img.profile-img {
   .touchpoint-text-box {
     height: auto;
   }
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
 }/*# sourceMappingURL=style.css.map */
