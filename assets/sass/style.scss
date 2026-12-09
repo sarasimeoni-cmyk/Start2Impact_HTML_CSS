@@ -1,13 +1,25 @@
 // =========================================
-// 1. VARIABILI
+// 1. VARIABILI CSS (:root) & SASS
 // =========================================
-$bg-cream: #F6F5F0;
-$bg-lavender: #E1DCF7;
-$bg-peach: #F6D8C6;
-$accent-purple: #6B3CE9;
-$accent-purple-hover: #572cc9;
-$text-dark: #1E1E1E;
-$text-muted: #5A5A5A;
+:root {
+  --color-cream: #F6F5F0;
+  --color-lavender: #E1DCF7;
+  --color-peach: #F6D8C6;
+  --color-primary: #6B3CE9;
+  --color-primary-hover: #572cc9;
+  --color-dark: #1E1E1E;
+  --color-muted: #5A5A5A;
+  --color-white: #ffffff;
+}
+
+$bg-cream: var(--color-cream);
+$bg-lavender: var(--color-lavender);
+$bg-peach: var(--color-peach);
+$accent-purple: var(--color-primary);
+$accent-purple-hover: var(--color-primary-hover);
+$text-dark: var(--color-dark);
+$text-muted: var(--color-muted);
+$color-white: var(--color-white);
 
 $font-heading: 'Fraunces', Georgia, serif;
 $font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -17,7 +29,7 @@ $font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 // =========================================
 @mixin pill-button($bg, $hover-bg, $padding: 0.65rem 1.75rem, $size: 0.9rem) {
   background-color: $bg;
-  color: #ffffff;
+  color: $color-white;
   border-radius: 50px;
   padding: $padding;
   font-size: $size;
@@ -26,7 +38,7 @@ $font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 
   &:hover {
     background-color: $hover-bg;
-    color: #ffffff;
+    color: $color-white;
     transform: translateY(-2px);
   }
 }
@@ -85,8 +97,8 @@ h1, h2, h3, .navbar-brand, .section-title {
 
 @media (min-width: 992px) {
   .py-lg-6 {
-    padding-top: 5.5rem !important;
-    padding-bottom: 5.5rem !important;
+    padding-top: 5.5rem;
+    padding-bottom: 5.5rem;
   }
 }
 
