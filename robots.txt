@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sarasimeoni-cmyk.github.io/Start2Impact_HTML_CSS/sitemap.xml
