@@ -29,7 +29,7 @@ $font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 // =========================================
 @mixin pill-button($bg, $hover-bg, $padding: 0.65rem 1.75rem, $size: 0.9rem) {
   background-color: $bg;
-  color: $color-white;
+  color: var(--color-white);
   border-radius: 50px;
   padding: $padding;
   font-size: $size;
@@ -38,7 +38,7 @@ $font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 
   &:hover {
     background-color: $hover-bg;
-    color: $color-white;
+    color: var(--color-white);
     transform: translateY(-2px);
   }
 }
@@ -48,8 +48,8 @@ $font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 // =========================================
 body {
   font-family: $font-body;
-  color: $text-dark;
-  background-color: $bg-cream;
+  color: var(--color-dark);
+  background-color: var(--color-cream);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -76,7 +76,7 @@ h1, h2, h3, .navbar-brand, .section-title {
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: $text-muted;
+  color: var(--color-muted);
   margin-bottom: 0.5rem;
 }
 
@@ -88,12 +88,12 @@ h1, h2, h3, .navbar-brand, .section-title {
 // =========================================
 // 4. SFONDI E COLORI UTILITY
 // =========================================
-.section-cream { background-color: $bg-cream; }
-.bg-lavender   { background-color: $bg-lavender; }
-.bg-peach      { background-color: $bg-peach; }
-.section-peach { background-color: $bg-peach; }
-.text-muted-custom { color: $text-muted; }
-.text-purple   { color: $accent-purple; }
+.section-cream { background-color: var(--color-cream); }
+.bg-lavender   { background-color: var(--color-lavender); }
+.bg-peach      { background-color: var(--color-peach); }
+.section-peach { background-color: var(--color-peach); }
+.text-muted-custom { color: var(--color-muted); }
+.text-purple   { color: var(--color-primary); }
 
 @media (min-width: 992px) {
   .py-lg-6 {
@@ -106,11 +106,11 @@ h1, h2, h3, .navbar-brand, .section-title {
 // 5. BOTTONI
 // =========================================
 .btn-dark-pill {
-  @include pill-button($text-dark, #333333);
+  @include pill-button(var(--color-dark), #333333);
 }
 
 .btn-purple-pill {
-  @include pill-button($accent-purple, $accent-purple-hover, 0.75rem 2.2rem, 0.95rem);
+  @include pill-button(var(--color-primary), var(--color-primary-hover), 0.75rem 2.2rem, 0.95rem);
 }
 
 // =========================================
@@ -161,13 +161,13 @@ h1, h2, h3, .navbar-brand, .section-title {
 .step-number {
   font-size: 0.85rem;
   font-weight: 600;
-  color: $accent-purple;
+  color: var(--color-primary);
 }
 
 .skill-tags span {
   font-size: 0.8rem;
   font-weight: 500;
-  color: $accent-purple;
+  color: var(--color-primary);
 }
 
 .project-thumb {
@@ -188,18 +188,18 @@ h1, h2, h3, .navbar-brand, .section-title {
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.05em;
-  color: $text-muted;
+  color: var(--color-muted);
 }
 
 .social-link {
-  color: $text-dark;
+  color: var(--color-dark);
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 500;
   transition: color 0.2s ease;
 
   &:hover {
-    color: $accent-purple;
+    color: var(--color-primary);
   }
 }
 
@@ -215,7 +215,7 @@ img.profile-img {
 }
 
 .cv-sidebar-peach {
-  background-color: $bg-peach;
+  background-color: var(--color-peach);
 }
 
 .cv-step-label,
@@ -225,17 +225,17 @@ img.profile-img {
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: $accent-purple;
+  color: var(--color-primary);
 }
 
 .cv-card {
   background-color: transparent;
-  border: 1px solid rgba(30, 30, 30, 0.14);
+  border: 1px solid color-mix(in srgb, var(--color-dark) 14%, transparent);
   transition: border-color 0.2s ease, background-color 0.2s ease;
 
   &:hover {
-    border-color: rgba($accent-purple, 0.4);
-    background-color: rgba(255, 255, 255, 0.45);
+    border-color: color-mix(in srgb, var(--color-primary) 40%, transparent);
+    background-color: color-mix(in srgb, var(--color-white) 45%, transparent);
   }
 }
 
@@ -243,13 +243,13 @@ img.profile-img {
 // 10. PAGINA CONTATTI (contatti.html)
 // =========================================
 .contact-info-box {
-  background-color: $bg-peach;
+  background-color: var(--color-peach);
   width: 100%;
 }
 
 .contact-form-card {
-  background-color: #ffffff;
-  border: 1px solid rgba(30, 30, 30, 0.1);
+  background-color: var(--color-white);
+  border: 1px solid color-mix(in srgb, var(--color-dark) 10%, transparent);
   width: 100%;
   flex: 1;
 }
@@ -257,17 +257,17 @@ img.profile-img {
 .custom-input {
   width: 100%;
   box-sizing: border-box;
-  background-color: $bg-cream;
-  border: 1px solid rgba(30, 30, 30, 0.15);
+  background-color: var(--color-cream);
+  border: 1px solid color-mix(in srgb, var(--color-dark) 15%, transparent);
   border-radius: 12px;
   padding: 0.7rem 1rem;
   font-size: 0.92rem;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 
   &:focus {
-    background-color: #ffffff;
-    border-color: $accent-purple;
-    box-shadow: 0 0 0 3px rgba($accent-purple, 0.15);
+    background-color: var(--color-white);
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-primary) 15%, transparent);
   }
 }
 
@@ -301,7 +301,7 @@ img.profile-img {
     font-weight: 600;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: $accent-purple;
+    color: var(--color-primary);
   }
 
   .project-img-wrapper img {
@@ -319,18 +319,18 @@ img.profile-img {
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: $accent-purple;
+  color: var(--color-primary);
 }
 
 // =========================================
 // 12. PAGINA SINGOLO PROGETTO
 // =========================================
 .back-link {
-  color: $text-dark;
+  color: var(--color-dark);
   transition: color 0.2s ease, transform 0.2s ease;
 
   &:hover {
-    color: $accent-purple;
+    color: var(--color-primary);
     transform: translateX(-3px);
   }
 }
@@ -341,8 +341,8 @@ img.profile-img {
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: $accent-purple;
-  background-color: rgba($accent-purple, 0.1);
+  color: var(--color-primary);
+  background-color: color-mix(in srgb, var(--color-primary) 10%, transparent);
   padding: 0.4rem 0.85rem;
   border-radius: 50px;
 }
@@ -351,8 +351,8 @@ img.profile-img {
   display: inline-block;
   font-size: 0.78rem;
   font-weight: 500;
-  color: $text-dark;
-  background-color: rgba(255, 255, 255, 0.65);
+  color: var(--color-dark);
+  background-color: color-mix(in srgb, var(--color-white) 65%, transparent);
   padding: 0.35rem 0.8rem;
   border-radius: 50px;
 }
@@ -361,7 +361,7 @@ img.profile-img {
   font-family: $font-heading;
   font-size: 1.75rem;
   font-weight: 600;
-  color: $accent-purple;
+  color: var(--color-primary);
   line-height: 1.1;
 }
 
@@ -378,7 +378,7 @@ img.profile-img {
 }
 
 .case-peach-box {
-  background-color: $bg-peach;
+  background-color: var(--color-peach);
 }
 
 .case-list {
@@ -433,8 +433,8 @@ img.profile-img {
 }
 
 .case-next-bar {
-  background-color: rgba(255, 255, 255, 0.55);
-  border: 1px solid rgba(30, 30, 30, 0.12);
+  background-color: color-mix(in srgb, var(--color-white) 55%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-dark) 12%, transparent);
 }
 
 .touchpoint-img-box,

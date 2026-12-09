@@ -207,12 +207,12 @@ img.profile-img {
 
 .cv-card {
   background-color: transparent;
-  border: 1px solid rgba(30, 30, 30, 0.14);
+  border: 1px solid color-mix(in srgb, var(--color-dark) 14%, transparent);
   transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 .cv-card:hover {
-  border-color: rgba(var(--color-primary), 0.4);
-  background-color: rgba(255, 255, 255, 0.45);
+  border-color: color-mix(in srgb, var(--color-primary) 40%, transparent);
+  background-color: color-mix(in srgb, var(--color-white) 45%, transparent);
 }
 
 .contact-info-box {
@@ -221,8 +221,8 @@ img.profile-img {
 }
 
 .contact-form-card {
-  background-color: #ffffff;
-  border: 1px solid rgba(30, 30, 30, 0.1);
+  background-color: var(--color-white);
+  border: 1px solid color-mix(in srgb, var(--color-dark) 10%, transparent);
   width: 100%;
   flex: 1;
 }
@@ -231,16 +231,16 @@ img.profile-img {
   width: 100%;
   box-sizing: border-box;
   background-color: var(--color-cream);
-  border: 1px solid rgba(30, 30, 30, 0.15);
+  border: 1px solid color-mix(in srgb, var(--color-dark) 15%, transparent);
   border-radius: 12px;
   padding: 0.7rem 1rem;
   font-size: 0.92rem;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 .custom-input:focus {
-  background-color: #ffffff;
+  background-color: var(--color-white);
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(var(--color-primary), 0.15);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-primary) 15%, transparent);
 }
 
 .projects-grid {
@@ -306,7 +306,7 @@ img.profile-img {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--color-primary);
-  background-color: rgba(var(--color-primary), 0.1);
+  background-color: color-mix(in srgb, var(--color-primary) 10%, transparent);
   padding: 0.4rem 0.85rem;
   border-radius: 50px;
 }
@@ -316,7 +316,7 @@ img.profile-img {
   font-size: 0.78rem;
   font-weight: 500;
   color: var(--color-dark);
-  background-color: rgba(255, 255, 255, 0.65);
+  background-color: color-mix(in srgb, var(--color-white) 65%, transparent);
   padding: 0.35rem 0.8rem;
   border-radius: 50px;
 }
@@ -395,8 +395,8 @@ img.profile-img {
 }
 
 .case-next-bar {
-  background-color: rgba(255, 255, 255, 0.55);
-  border: 1px solid rgba(30, 30, 30, 0.12);
+  background-color: color-mix(in srgb, var(--color-white) 55%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-dark) 12%, transparent);
 }
 
 .touchpoint-img-box,
