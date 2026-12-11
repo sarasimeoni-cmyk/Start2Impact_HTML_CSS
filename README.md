@@ -30,5 +30,23 @@ Portfolio web realizzato per il Master in UX/UI Design di **Start2Impact Univers
 
 1. Clona il repository:
    ```bash
-   git clone [https://github.com/sarasimeoni-cmyk/Start2Impact_HTML_CSS.git](https://github.com/sarasimeoni-cmyk/Start2Impact_HTML_CSS.git)
+   git clone https://github.com/sarasimeoni-cmyk/Start2Impact_HTML_CSS.git
    cd Start2Impact_HTML_CSS
+   ```
+2. Avvia un server locale nella cartella principale (ad esempio con `npx serve`):
+   ```bash
+   npx serve .
+   ```
+3. Apri nel browser l'indirizzo locale mostrato nel terminale (es. `http://localhost:3000`).
+
+---
+
+## Compilazione Sass (SCSS)
+
+Per modificare gli stili e ricompilare il file CSS principale:
+
+```bash
+sass --watch assets/sass/style.scss:assets/css/style.css
+```
+
+*(Se usi l'estensione **Live Sass Compiler** su VS Code, ti basta aprire `assets/sass/style.scss` e cliccare su **Watch Sass** nella barra di stato in basso).*
